@@ -1,0 +1,26 @@
+{
+  "name": "dsh-grill",
+  "displayName": {
+    "en": "Grill My Plan",
+    "zh": "方案拷问官"
+  },
+  "tagline": {
+    "en": "7 brutal questions before you write a line of code.",
+    "zh": "写第一行代码前，先被追问 7 个尖锐问题"
+  },
+  "description": {
+    "en": "7 brutal questions before you write a line of code. No config, no API key. Read-only: an 80-question bank across 8 dimensions, a 0-100 readiness score, and a one-page Plan Hardening Sheet with kill criteria.",
+    "zh": "动手前先被问穿：7 个尖锐问题补齐假设、未知与止损线；8 个维度 80 题题库，0–100 可开工度评分，一页《方案加固表》。零配置、零密钥、只读。"
+  },
+  "tags": ["dsh", "planning", "questions", "socratic", "review", "before-coding"],
+  "tools": ["grill_plan", "grill_answer", "grill_finish"],
+  "commands": ["grill"],
+  "install": "dsh plugin --profile web add dsh-grill",
+  "compat": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20",
+    "l5": true
+  },
+  "license": "MIT",
+  "price": 0
+}
