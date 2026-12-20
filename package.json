@@ -1,8 +1,8 @@
 {
   "name": "dsh-grill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "7 brutal questions before you write a line of code. No config, no API key: a readiness score, a hardening sheet and kill criteria for any plan or idea.",
-  "keywords": ["dsh", "dsh-plugin", "planning", "questions", "socratic", "review", "before-coding", "startup", "product"],
+  "keywords": ["dsh", "dsh-plugin", "planning", "questions", "socratic", "review", "before-coding", "startup", "product","提问","需求评审","立项"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
